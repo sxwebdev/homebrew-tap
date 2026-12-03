@@ -7,9 +7,9 @@ class Xmigrator < Formula
   head "https://github.com/sxwebdev/xmigrator.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/sxwebdev/homebrew-tap/releases/download/xmigrator-0.1.0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "26e8d3f5796b9178ed94afc6da7b4667577e62974eb98758c645279692cd5ae7"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "30f0b463a15851ed2b1dbefa0a36cde0e500cb95b1719bfd0e395ee5a4e4c650"
+    root_url "https://github.com/sxwebdev/homebrew-tap/releases/download/xmigrator-0.1.1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "c1b3348f3c772c09b933d4865c3aee48d51a0230173bd8721306b57e49922969"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "0bacd06f55f9507b99d024c1efc9e43b8d15e243c1bf8d1f2e60d8e6e3270b35"
   end
 
   depends_on "go" => :build
