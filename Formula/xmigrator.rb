@@ -1,8 +1,8 @@
 class Xmigrator < Formula
   desc "Transactional SQL migrations for PostgreSQL and SQLite"
   homepage "https://github.com/sxwebdev/xmigrator"
-  url "https://github.com/sxwebdev/xmigrator/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "860b823549f92e9ed295834b63f74a018428773c279335bf8db3a3b5a76c8ac8"
+  url "https://github.com/sxwebdev/xmigrator/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "2f6ad6310d68aa8200d60b4baaa3860b207744260d2bf9b58ec1bb34cce43194"
   license "MIT"
   head "https://github.com/sxwebdev/xmigrator.git", branch: "master"
 
