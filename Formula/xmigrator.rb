@@ -6,6 +6,12 @@ class Xmigrator < Formula
   license "MIT"
   head "https://github.com/sxwebdev/xmigrator.git", branch: "master"
 
+  bottle do
+    root_url "https://github.com/sxwebdev/homebrew-tap/releases/download/xmigrator-0.1.0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "26e8d3f5796b9178ed94afc6da7b4667577e62974eb98758c645279692cd5ae7"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "30f0b463a15851ed2b1dbefa0a36cde0e500cb95b1719bfd0e395ee5a4e4c650"
+  end
+
   depends_on "go" => :build
 
   def install
