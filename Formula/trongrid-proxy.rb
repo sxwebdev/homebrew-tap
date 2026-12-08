@@ -3,6 +3,12 @@ class TrongridProxy < Formula
   homepage "https://github.com/sxwebdev/trongrid-proxy"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/sxwebdev/homebrew-tap/releases/download/trongrid-proxy-0.1.0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "9570267e5e8fcae54054b55bf420545736ba3b2d92eb4a732a1a263bdfa8dde5"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "4df1d4b0a7d1d403cb176b9b582b80fbdd4d0d2aaa803726a27638af848510d5"
+  end
+
   # Pre-built binaries of the GitHub release: installing needs no Go.
   on_macos do
     on_arm do
