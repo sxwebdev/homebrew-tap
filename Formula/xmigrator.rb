@@ -4,6 +4,12 @@ class Xmigrator < Formula
   license "MIT"
   revision 1
 
+  bottle do
+    root_url "https://github.com/sxwebdev/homebrew-tap/releases/download/xmigrator-0.1.1_1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "4bdf0a925794ff670d839f31c373c4a6d7d5ee06d2a82a945621754dca8ee7d6"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "279498baa7b10f3cd803db288ba466b5d9d21ffcdb70e66b7bea952a5f1d9c33"
+  end
+
   # Pre-built binaries of the GitHub release: installing needs no Go.
   on_macos do
     on_arm do
