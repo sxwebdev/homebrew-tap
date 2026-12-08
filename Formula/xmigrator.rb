@@ -1,28 +1,34 @@
 class Xmigrator < Formula
   desc "Transactional SQL migrations for PostgreSQL and SQLite"
   homepage "https://github.com/sxwebdev/xmigrator"
-  url "https://github.com/sxwebdev/xmigrator/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "2f6ad6310d68aa8200d60b4baaa3860b207744260d2bf9b58ec1bb34cce43194"
   license "MIT"
-  head "https://github.com/sxwebdev/xmigrator.git", branch: "master"
+  revision 1
 
-  bottle do
-    root_url "https://github.com/sxwebdev/homebrew-tap/releases/download/xmigrator-0.1.1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "c1b3348f3c772c09b933d4865c3aee48d51a0230173bd8721306b57e49922969"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "0bacd06f55f9507b99d024c1efc9e43b8d15e243c1bf8d1f2e60d8e6e3270b35"
+  # Pre-built binaries of the GitHub release: installing needs no Go.
+  on_macos do
+    on_arm do
+      url "https://github.com/sxwebdev/xmigrator/releases/download/v0.1.1/xmigrator_0.1.1_darwin_arm64.tar.gz"
+      sha256 "f465c01e12c5e0c0d3775478013c9bdb8816e708283ddce5be546c51b4905e87"
+    end
+    on_intel do
+      url "https://github.com/sxwebdev/xmigrator/releases/download/v0.1.1/xmigrator_0.1.1_darwin_amd64.tar.gz"
+      sha256 "b7a21ede59c0fe83bbef11c35b9e3a4afd0cc3ccdc2b3ef82f0f599c91ff1a2b"
+    end
   end
 
-  depends_on "go" => :build
+  on_linux do
+    on_arm do
+      url "https://github.com/sxwebdev/xmigrator/releases/download/v0.1.1/xmigrator_0.1.1_linux_arm64.tar.gz"
+      sha256 "4b3df6b8dd83054f07f7de76f7f19ce9cc9e2e8163f114975aa556ece7c0af37"
+    end
+    on_intel do
+      url "https://github.com/sxwebdev/xmigrator/releases/download/v0.1.1/xmigrator_0.1.1_linux_amd64.tar.gz"
+      sha256 "fbbc51dc9edd09d5bf5463f8c020d069eca24df1d88f5c8bfc6c650f9cebdde1"
+    end
+  end
 
   def install
-    # The CLI is its own module. Its go.sum cannot list the xmigrator modules of
-    # the same release, because they are tagged together with it, so -mod=mod
-    # lets Go add them and verify them through the checksum database.
-    ENV["CGO_ENABLED"] = "0"
-    ENV["GOWORK"] = "off"
-    cd "cmd/xmigrator" do
-      system "go", "build", "-mod=mod", *std_go_args(ldflags: "-s -w -X main.version=v#{version}")
-    end
+    bin.install "xmigrator"
   end
 
   test do
