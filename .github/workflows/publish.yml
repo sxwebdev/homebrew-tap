@@ -2,7 +2,7 @@
 # them to a release of this tap, adds the bottle block to the formula and
 # pushes the result to master.
 #
-# It runs on its own once test-bot passes on a version bump that the xmigrator
+# It runs on its own once test-bot passes on a version bump that a tool's
 # release opened (branch bump/*, in this repository, never a fork), and can be
 # run by hand for any other pull request.
 name: brew pr-pull
