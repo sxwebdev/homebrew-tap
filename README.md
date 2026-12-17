@@ -1,13 +1,15 @@
 # sxwebdev Homebrew tap
 
-Formulae for sxwebdev tools. Every formula installs the pre-built binary of
-its GitHub release (macOS and Linux, arm64 and x86_64), so none of them needs Go.
+Formulae for sxwebdev tools on macOS and Linux, for arm64 and x86_64.
+Release formulae install pre-built binaries. Before the first release,
+the xconfig formula builds a pinned source archive with Go.
 
 ## Install
 
 ```bash
 brew trust --tap sxwebdev/tap
 brew install sxwebdev/tap/xmigrator
+brew install sxwebdev/tap/xconfig
 brew install sxwebdev/tap/trongrid-proxy
 brew install sxwebdev/tap/evm-proxy
 brew install sxwebdev/tap/skills
@@ -21,6 +23,7 @@ Upgrade with `brew upgrade <formula>`.
 | Formula | Description |
 | --- | --- |
 | [xmigrator](https://github.com/sxwebdev/xmigrator) | Transactional SQL migrations for PostgreSQL and SQLite |
+| [xconfig](https://github.com/sxwebdev/xconfig) | Manage encrypted local configuration profiles |
 | [trongrid-proxy](https://github.com/sxwebdev/trongrid-proxy) | Any TronGrid request, with API key rotation |
 | [evm-proxy](https://github.com/sxwebdev/evm-proxy) | JSON-RPC to EVM chains through your own endpoints, with failover |
 | [skills](https://github.com/sxwebdev/skills) | Manage AI agent skills from Git repositories and local paths |
