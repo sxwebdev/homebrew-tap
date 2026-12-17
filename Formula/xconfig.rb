@@ -1,7 +1,6 @@
 class Xconfig < Formula
   desc "Manage encrypted local configuration profiles"
   homepage "https://github.com/sxwebdev/xconfig"
-  version "0.7.0"
   license "MIT"
   revision 1
 
