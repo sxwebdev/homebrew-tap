@@ -12,6 +12,11 @@ class XconfigKeychain < Formula
   )
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/sxwebdev/homebrew-tap/releases/download/xconfig-keychain-1.0.0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "38960b8d262c867ed7e3dfaaa15234714c6cdb048ada323f16da3d27e7e77536"
+  end
+
   depends_on :macos
 
   def install
