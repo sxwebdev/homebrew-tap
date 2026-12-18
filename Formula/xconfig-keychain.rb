@@ -5,6 +5,7 @@ class XconfigKeychain < Formula
     arm:   "https://github.com/sxwebdev/xconfig/releases/download/cmd/xconfig-keychain/v1.0.0/xconfig-keychain_1.0.0_darwin_arm64.tar.gz",
     intel: "https://github.com/sxwebdev/xconfig/releases/download/cmd/xconfig-keychain/v1.0.0/xconfig-keychain_1.0.0_darwin_amd64.tar.gz",
   )
+  version "1.0.0"
   sha256 on_arch_conditional(
     arm:   "70dcecbf17fb30c1e37a73c346641c2feb65fce21daf0441d0668d9a23681d0c",
     intel: "34fb6fb20641e5bdfcda9674358de62a2a066d7531118b5a87d7d0786188e1ca",
@@ -18,6 +19,6 @@ class XconfigKeychain < Formula
   end
 
   test do
-    assert_match version.to_s, shell_output("#{libexec}/xconfig-keychain --version")
+    assert_equal "xconfig-keychain version v#{version}", shell_output("#{libexec}/xconfig-keychain --version").strip
   end
 end
