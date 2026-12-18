@@ -3,37 +3,34 @@ class Xconfig < Formula
   homepage "https://github.com/sxwebdev/xconfig"
   license "MIT"
 
-  bottle do
-    root_url "https://github.com/sxwebdev/homebrew-tap/releases/download/xconfig-0.7.1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "ff6aea5cff69d91476c1b33b5c8fe3a69b47187f11c29ea6f1c46b023cb9fa1d"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "8d506b83037f913c76a03d5110f44783366e108428696d8e628c0d1173251c76"
-  end
-
   # Pre-built binaries of the GitHub release: installing needs no Go.
   on_macos do
+    depends_on "sxwebdev/tap/xconfig-keychain"
+
     on_arm do
-      url "https://github.com/sxwebdev/xconfig/releases/download/v0.7.1/xconfig_0.7.1_darwin_arm64.tar.gz"
-      sha256 "81bd27e89bee9f10f9b720c695a5f0429175143fbeaad5597694d3b9961d3d46"
+      url "https://github.com/sxwebdev/xconfig/releases/download/v0.8.0/xconfig_0.8.0_darwin_arm64.tar.gz"
+      sha256 "da36eb974fd0a88c7a0608c79ee2648cb6300b9bd1afb14ab8c5eb6b975b1437"
     end
     on_intel do
-      url "https://github.com/sxwebdev/xconfig/releases/download/v0.7.1/xconfig_0.7.1_darwin_amd64.tar.gz"
-      sha256 "ca645f0faa006e333388141116a9b5c1e9cbb43686e47a33e4a6690cccba6dae"
+      url "https://github.com/sxwebdev/xconfig/releases/download/v0.8.0/xconfig_0.8.0_darwin_amd64.tar.gz"
+      sha256 "a75cda5ad26951e2fa0fdff642a87fd8e6d37f3cf60d765000b6007486578a25"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sxwebdev/xconfig/releases/download/v0.7.1/xconfig_0.7.1_linux_arm64.tar.gz"
-      sha256 "053c5eecc0f64761fcd2f6734d42022e81633c5830a4fa431ec2421e28b48023"
+      url "https://github.com/sxwebdev/xconfig/releases/download/v0.8.0/xconfig_0.8.0_linux_arm64.tar.gz"
+      sha256 "e53b0ac643dadf1504c4d93c78f4b876221867ff21e8b35d382933dd8fdb66e7"
     end
     on_intel do
-      url "https://github.com/sxwebdev/xconfig/releases/download/v0.7.1/xconfig_0.7.1_linux_amd64.tar.gz"
-      sha256 "2ea002ef2d87ab4fa89c4d72f44388c07d49676a3884c5640c1d9ca2d1536d6d"
+      url "https://github.com/sxwebdev/xconfig/releases/download/v0.8.0/xconfig_0.8.0_linux_amd64.tar.gz"
+      sha256 "2bc5e4f5e2c01986fbc19d6b63ca5657ed74df1a9787ec6f6dfb60bd6276af93"
     end
   end
 
   def install
     bin.install "xconfig"
+    libexec.install "xconfig.json" if OS.mac?
   end
 
   test do
