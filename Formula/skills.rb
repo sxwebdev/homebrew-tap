@@ -3,6 +3,12 @@ class Skills < Formula
   homepage "https://github.com/sxwebdev/skills"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/sxwebdev/homebrew-tap/releases/download/skills-0.1.1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "cabffce88d77c9b64a78a3cefae791922d19f8c36b1ca46bd6a28c802f011ca1"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "42cbd448af44def0f1232e2915b79ac113d76b3a54049d25f95c488e3e70aa57"
+  end
+
   # Pre-built binaries of the GitHub release: installing needs no Go.
   on_macos do
     on_arm do
