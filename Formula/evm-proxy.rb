@@ -3,6 +3,12 @@ class EvmProxy < Formula
   homepage "https://github.com/sxwebdev/evm-proxy"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/sxwebdev/homebrew-tap/releases/download/evm-proxy-0.1.1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "cb51fee9c6328ef8a0fa1bca3410dfbd3b6470ad7cae552a8254d77caf30950d"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "c4d1f1f9a575b9a8db506dc3cb21067ce4b3752992de991768454fcf580ad6c3"
+  end
+
   # Pre-built binaries of the GitHub release: installing needs no Go.
   on_macos do
     on_arm do
