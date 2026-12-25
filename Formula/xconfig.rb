@@ -3,34 +3,28 @@ class Xconfig < Formula
   homepage "https://github.com/sxwebdev/xconfig"
   license "MIT"
 
-  bottle do
-    root_url "https://github.com/sxwebdev/homebrew-tap/releases/download/xconfig-0.8.0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "e737af966693e4da87edc91e7fb866f8a8175919ea1af369de38468532cb0be3"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "9c45c14fca663ca5ae6082d4c33c7455ba82a9b5950cd46cf5c93a9ac8edf35e"
-  end
-
   # Pre-built binaries of the GitHub release: installing needs no Go.
   on_macos do
     depends_on "sxwebdev/tap/xconfig-keychain"
 
     on_arm do
-      url "https://github.com/sxwebdev/xconfig/releases/download/v0.8.0/xconfig_0.8.0_darwin_arm64.tar.gz"
-      sha256 "da36eb974fd0a88c7a0608c79ee2648cb6300b9bd1afb14ab8c5eb6b975b1437"
+      url "https://github.com/sxwebdev/xconfig/releases/download/v0.8.1/xconfig_0.8.1_darwin_arm64.tar.gz"
+      sha256 "09e9c18656e0a3d289fa0dd7d5857b4a9217a634aeeb703f20c76d538c69bc53"
     end
     on_intel do
-      url "https://github.com/sxwebdev/xconfig/releases/download/v0.8.0/xconfig_0.8.0_darwin_amd64.tar.gz"
-      sha256 "a75cda5ad26951e2fa0fdff642a87fd8e6d37f3cf60d765000b6007486578a25"
+      url "https://github.com/sxwebdev/xconfig/releases/download/v0.8.1/xconfig_0.8.1_darwin_amd64.tar.gz"
+      sha256 "d778d8a49cf8ba5fefe3c83bcec9b7dac0ba85965696f2a0d315350a13b584e3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sxwebdev/xconfig/releases/download/v0.8.0/xconfig_0.8.0_linux_arm64.tar.gz"
-      sha256 "e53b0ac643dadf1504c4d93c78f4b876221867ff21e8b35d382933dd8fdb66e7"
+      url "https://github.com/sxwebdev/xconfig/releases/download/v0.8.1/xconfig_0.8.1_linux_arm64.tar.gz"
+      sha256 "5c5148e04ca86db106887e8bb0703229bd11ceae8067ed5f1496385597b2dbb1"
     end
     on_intel do
-      url "https://github.com/sxwebdev/xconfig/releases/download/v0.8.0/xconfig_0.8.0_linux_amd64.tar.gz"
-      sha256 "2bc5e4f5e2c01986fbc19d6b63ca5657ed74df1a9787ec6f6dfb60bd6276af93"
+      url "https://github.com/sxwebdev/xconfig/releases/download/v0.8.1/xconfig_0.8.1_linux_amd64.tar.gz"
+      sha256 "a11656a69c45ae3d302e374c78f2f96f14983d1a6c7f0c21debeabc61adfb07f"
     end
   end
 
