@@ -3,6 +3,12 @@ class Xconfig < Formula
   homepage "https://github.com/sxwebdev/xconfig"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/sxwebdev/homebrew-tap/releases/download/xconfig-0.8.1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "2935072088e2c487925cf74e9dd0bd67f9afe14036d0c6189a11ac86268223aa"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "1765b6aca28a7cda33ae63a43b8ab869cc335c18c223ae9938266e779f2b1d35"
+  end
+
   # Pre-built binaries of the GitHub release: installing needs no Go.
   on_macos do
     depends_on "sxwebdev/tap/xconfig-keychain"
