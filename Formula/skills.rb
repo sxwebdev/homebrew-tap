@@ -3,32 +3,26 @@ class Skills < Formula
   homepage "https://github.com/sxwebdev/skills"
   license "MIT"
 
-  bottle do
-    root_url "https://github.com/sxwebdev/homebrew-tap/releases/download/skills-0.1.0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "f800121e7ca53449aa357e8c78415ceb9621e3f13b5d03c2c4f8121424d87395"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "1820154150b173ce0852e5b5afd73a5b40ca0c855c9d20e732ed63d5c93741b7"
-  end
-
   # Pre-built binaries of the GitHub release: installing needs no Go.
   on_macos do
     on_arm do
-      url "https://github.com/sxwebdev/skills/releases/download/v0.1.0/skills_0.1.0_darwin_arm64.tar.gz"
-      sha256 "12730d4e4d7d9b0b70b174d092c5b285d3002f7eb8d66d310874011b4979b30d"
+      url "https://github.com/sxwebdev/skills/releases/download/v0.1.1/skills_0.1.1_darwin_arm64.tar.gz"
+      sha256 "3ae1cf5de56b205142a15832d08518ce085de9ac5f70155d6a2ad7f2fcb1da33"
     end
     on_intel do
-      url "https://github.com/sxwebdev/skills/releases/download/v0.1.0/skills_0.1.0_darwin_amd64.tar.gz"
-      sha256 "5ddb4ba50a5517122f8be23d93a432cd11b2cc14749aae7a93cb0e7e5014316d"
+      url "https://github.com/sxwebdev/skills/releases/download/v0.1.1/skills_0.1.1_darwin_amd64.tar.gz"
+      sha256 "6ba062007194ef2bb28a3ea8a16429ccf7bd9d3686c3b4747c4b833b3793115a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sxwebdev/skills/releases/download/v0.1.0/skills_0.1.0_linux_arm64.tar.gz"
-      sha256 "bff5f610c68409aaf73868b159527dee33a00e7a49ab0c7f9e5e30f2c7844129"
+      url "https://github.com/sxwebdev/skills/releases/download/v0.1.1/skills_0.1.1_linux_arm64.tar.gz"
+      sha256 "de8177bdc9f01aa2e54f635e33494e783020630e7e7dc7088b7a8ee681b80614"
     end
     on_intel do
-      url "https://github.com/sxwebdev/skills/releases/download/v0.1.0/skills_0.1.0_linux_amd64.tar.gz"
-      sha256 "1a9218fa5f46ce7895ab51c7b80702d60a46c44babbaad7a461b09860eb4f154"
+      url "https://github.com/sxwebdev/skills/releases/download/v0.1.1/skills_0.1.1_linux_amd64.tar.gz"
+      sha256 "3cf4d886e5e6c6ee9bd906a45a77b7d4692058b1dfe157542d6f8ca85f89ad92"
     end
   end
 
